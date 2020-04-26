@@ -24,6 +24,7 @@ SET foreign_key_checks = 1;
 
 Using these commands the import will take 1-2 mins vs much longer.
 
+[Taken from this source](https://stackoverflow.com/a/22155778/610880).
 
 ---
 
