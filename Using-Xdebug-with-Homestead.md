@@ -34,7 +34,7 @@ Don't forget to port map your project in the `launch.json` config for the PHP De
             "request": "launch",
             "port": 9000,
             "pathMappings": {
-                "/home/vagrant/houseable": "${workspaceRoot}",
+                "/home/vagrant/code": "${workspaceRoot}",
             },
         },
         {
