@@ -23,3 +23,14 @@ SET foreign_key_checks = 1;
 ```
 
 Using these commands the import will take 1-2 mins vs much longer.
+
+
+---
+
+## Alternative Methods
+
+You may use this for smaller databases as a one liner.
+
+`mysql your_database < database.sql --default-character-set=utf8mb4 --force`
+
+This assumes you are in the ~/code project folder and have added database.sql backup in this folder.
