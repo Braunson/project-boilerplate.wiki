@@ -1,5 +1,3 @@
-# Importing Large MySQL Databases
-
 The production database as of writing this is just over 3 GB. Importing this via PHPMyAdmin isn't ideal so instead we can use MySQL's `source` command. These are the commands you would want to use, adjusting your source path and filename to your location and file of your production database dump.
 
 ```
@@ -18,7 +16,7 @@ SET foreign_key_checks = 0;
 USE homestead;
 
 --Import your sql dump file
-source /home/vagrant/code/mysqldump.sql
+source /home/vagrant/code/mysqldump.sql;
 
 --Remember to enable foreign key checks when procedure is complete!
 SET foreign_key_checks = 1;
