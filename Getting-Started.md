@@ -23,7 +23,7 @@ The commands 2-4 may take a few minutes to install there required packages for t
 Once all is completed you'll see the commands finish and then you will be able to access the sites from the following links:
 
 - [https://project.local](https://project.local)
-- [https://pma.project.local(https://pma.project.local)
+- [https://pma.project.local](https://pma.project.local)
 
 The first link is to access the code base, the second is to access phpMyAdmin.
 
